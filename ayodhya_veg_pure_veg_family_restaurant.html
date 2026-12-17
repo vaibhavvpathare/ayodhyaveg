@@ -1,0 +1,1612 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ayodhya Veg — Pure Veg Family Restaurant | Erandwane, Pune</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+          colors: {
+            cream: '#FFFDF8',
+            saffron: {
+              50: '#FFF8ED',
+              100: '#FFEFD4',
+              500: '#F59E0B',
+              600: '#D97706',
+              700: '#B45309',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Hide scrollbar for horizontal category pills */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    /* Authentic Indian FSSAI Pure Veg Green Symbol */
+    .veg-badge {
+      width: 15px;
+      height: 15px;
+      border: 1.5px solid #15803d;
+      border-radius: 3px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      background: #ffffff;
+    }
+    .veg-badge::after {
+      content: '';
+      width: 7px;
+      height: 7px;
+      background-color: #15803d;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="bg-amber-50/50 text-stone-800 font-sans min-h-screen flex flex-col items-center">
+
+  <!-- Main Mobile-First Container (Centered max-w-md card on desktop, edge-to-edge on mobile) -->
+  <div class="w-full max-w-md bg-cream min-h-screen shadow-xl shadow-stone-900/10 border-x border-amber-100/80 pb-24 relative">
+
+    <!-- ===================================================================== -->
+    <!-- 1. WARM PURE-VEG BRANDING & HERO HEADER                               -->
+    <!-- ===================================================================== -->
+    <header class="relative">
+      <!-- Rich Saffron & Emerald Decorative Top Banner -->
+      <div class="h-36 bg-gradient-to-br from-amber-600 via-orange-600 to-amber-700 relative overflow-hidden">
+        <!-- Subtle Mandala-inspired radial pattern -->
+        <div class="absolute -right-10 -top-10 w-44 h-44 rounded-full border-[16px] border-white/10"></div>
+        <div class="absolute -left-12 -bottom-12 w-40 h-40 rounded-full border-[14px] border-amber-300/15"></div>
+
+        <!-- Top Pure Veg Seal -->
+        <div class="relative z-10 px-4 pt-3.5 flex items-center justify-between">
+          <span class="inline-flex items-center gap-1.5 bg-emerald-950/75 backdrop-blur-sm text-emerald-100 border border-emerald-400/30 px-3 py-1 rounded-full text-[11px] font-bold tracking-wide">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            100% PURE VEGETARIAN
+          </span>
+          <span class="inline-flex items-center gap-1 bg-white/15 backdrop-blur-sm text-white px-2.5 py-1 rounded-full text-[11px] font-semibold">
+            <i data-lucide="nfc" class="w-3.5 h-3.5"></i>
+            Table Tap
+          </span>
+        </div>
+      </div>
+
+      <!-- Restaurant Identity Card -->
+      <div class="px-4 -mt-14 relative z-10">
+        <div class="bg-white rounded-3xl p-5 shadow-md shadow-amber-900/5 border border-amber-100 text-center">
+          <!-- Emblem Logo -->
+          <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-amber-50 to-orange-100 border-4 border-white shadow-md mx-auto -mt-14 flex flex-col items-center justify-center">
+            <span class="text-3xl leading-none">🌿</span>
+            <span class="text-[9px] font-extrabold tracking-widest uppercase text-emerald-800 mt-1">Pure Veg</span>
+          </div>
+
+          <div class="mt-2.5 flex items-center justify-center gap-1.5">
+            <h1 id="display-shop-name" class="font-serif text-2xl font-extrabold text-stone-900 tracking-tight">Ayodhya Veg</h1>
+            <i data-lucide="badge-check" class="w-5 h-5 text-emerald-600 shrink-0" title="Verified Restaurant"></i>
+          </div>
+
+          <p id="display-tagline" class="text-xs font-medium text-stone-500 mt-1">
+            Pure Veg Family Restaurant • Vakil Nagar, Erandwane, Pune
+          </p>
+
+          <!-- Quick Info Pills -->
+          <div class="flex items-center justify-center gap-1.5 mt-3.5 flex-wrap">
+            <span class="inline-flex items-center gap-1 bg-emerald-50 text-emerald-800 border border-emerald-200 px-2.5 py-1 rounded-full text-[11px] font-bold">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-pulse"></span>
+              Open • Family Dining
+            </span>
+            <span class="inline-flex items-center gap-1 bg-amber-50 text-amber-800 border border-amber-200 px-2.5 py-1 rounded-full text-[11px] font-semibold">
+              <i data-lucide="utensils" class="w-3 h-3 text-amber-600"></i>
+              South &amp; North Indian
+            </span>
+            <span class="inline-flex items-center gap-1 bg-stone-100 text-stone-700 px-2.5 py-1 rounded-full text-[11px] font-semibold">
+              <i data-lucide="map-pin" class="w-3 h-3 text-rose-500"></i>
+              Erandwane
+            </span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- 2. PRIMARY HERO CTA: RATE US ON GOOGLE                                -->
+    <!-- ===================================================================== -->
+    <section class="px-4 mt-4">
+      <a href="https://search.google.com/local/writereview?placeid=ChIJ_YC3m3m_wjsRiQyTt5DW4yg" target="_blank" rel="noopener noreferrer" class="block w-full group relative overflow-hidden rounded-2xl bg-gradient-to-r from-emerald-700 via-emerald-600 to-teal-600 p-4 text-white shadow-lg shadow-emerald-700/25 hover:shadow-emerald-700/35 transition-all active:scale-[0.98]">
+        <div class="flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3.5">
+            <div class="w-12 h-12 rounded-xl bg-white flex items-center justify-center shrink-0 shadow-sm">
+              <!-- Official Google 'G' SVG -->
+              <svg class="w-6 h-6" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#4285F4" d="M23.745 12.27c0-.79-.07-1.54-.19-2.27h-11.3v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"></path>
+                <path fill="#34A853" d="M12.255 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96h-3.98v3.09C3.515 21.3 7.565 24 12.255 24z"></path>
+                <path fill="#FBBC05" d="M5.525 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62h-3.98a11.86 11.86 0 000 10.76l3.98-3.09z"></path>
+                <path fill="#EA4335" d="M12.255 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C18.205 1.19 15.495 0 12.255 0c-4.69 0-8.74 2.7-10.71 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"></path>
+              </svg>
+            </div>
+            <div>
+              <div class="text-base font-extrabold tracking-tight flex items-center gap-1.5">
+                Rate Us on Google
+                <span class="text-amber-300 text-xs tracking-wider">★★★★★</span>
+              </div>
+              <p class="text-xs text-emerald-100 mt-0.5">Loved our food &amp; hospitality? Tap to review!</p>
+            </div>
+          </div>
+          <div class="w-8 h-8 rounded-full bg-white/15 flex items-center justify-center shrink-0 group-hover:translate-x-0.5 transition">
+            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+          </div>
+        </div>
+      </a>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 3. PRIMARY ACTION GRID (TAP ACTIONS)                                  -->
+    <!-- ===================================================================== -->
+    <section class="px-4 mt-5">
+      <div class="flex items-center justify-between mb-2.5 px-1">
+        <h2 class="text-[11px] font-bold uppercase tracking-wider text-stone-400">Quick Table &amp; Restaurant Actions</h2>
+      </div>
+
+      <div class="grid grid-cols-2 gap-2.5">
+        <!-- 1. Interactive Digital Menu -->
+        <a href="#digital-menu-section" class="bg-amber-600 hover:bg-amber-700 text-white rounded-2xl p-3.5 shadow-sm shadow-amber-600/20 transition active:scale-[0.98] flex flex-col justify-between gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-white/20 flex items-center justify-center">
+            <i data-lucide="book-open" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <div class="text-xs font-extrabold">Digital Menu</div>
+            <div class="text-[11px] text-amber-100 leading-tight mt-0.5">Browse dishes &amp; prices</div>
+          </div>
+        </a>
+
+        <!-- 2. WhatsApp / Table Inquiry -->
+        <a href="https://wa.me/919730207078?text=Hi%20Ayodhya%20Veg%2C%20I%20would%20like%20to%20inquire%20about%20menu%20%2F%20table%20availability." target="_blank" rel="noopener noreferrer" class="bg-white hover:bg-emerald-50/70 border border-stone-200/90 rounded-2xl p-3.5 shadow-sm transition active:scale-[0.98] flex flex-col justify-between gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center">
+            <i data-lucide="message-circle" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <div class="text-xs font-bold text-stone-900">WhatsApp Inquiry</div>
+            <div class="text-[11px] text-stone-500 leading-tight mt-0.5">Table booking &amp; parcel</div>
+          </div>
+        </a>
+
+        <!-- 3. Call Restaurant -->
+        <a href="tel:+919730207078" class="bg-white hover:bg-amber-50/70 border border-stone-200/90 rounded-2xl p-3.5 shadow-sm transition active:scale-[0.98] flex flex-col justify-between gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center">
+            <i data-lucide="phone-call" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <div class="text-xs font-bold text-stone-900">Call Restaurant</div>
+            <div class="text-[11px] text-stone-500 leading-tight mt-0.5">097302 07078</div>
+          </div>
+        </a>
+
+        <!-- 4. Get Directions -->
+        <a href="https://maps.app.goo.gl/4v758ufW66zVrhab6" target="_blank" rel="noopener noreferrer" class="bg-white hover:bg-rose-50/70 border border-stone-200/90 rounded-2xl p-3.5 shadow-sm transition active:scale-[0.98] flex flex-col justify-between gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-rose-100 text-rose-600 flex items-center justify-center">
+            <i data-lucide="navigation" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <div class="text-xs font-bold text-stone-900">Get Directions</div>
+            <div class="text-[11px] text-stone-500 leading-tight mt-0.5">Open Google Maps</div>
+          </div>
+        </a>
+
+        <!-- 5. Save Contact (.vcf) — Full width to keep the 2-column grid balanced -->
+        <button type="button" onclick="downloadRestaurantVCard()" class="col-span-2 bg-white hover:bg-indigo-50/70 border border-stone-200/90 rounded-2xl p-3.5 shadow-sm transition active:scale-[0.98] flex items-center justify-between gap-3 text-left">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center shrink-0">
+              <i data-lucide="user-plus" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <div class="text-xs font-bold text-stone-900">Save Contact</div>
+              <div class="text-[11px] text-stone-500 leading-tight mt-0.5">Add to phonebook (.vcf)</div>
+            </div>
+          </div>
+          <i data-lucide="download" class="w-4 h-4 text-indigo-600 shrink-0 mr-1"></i>
+        </button>
+      </div>
+
+      <!-- Guest Wi-Fi Strip -->
+      <div id="guest-wifi-card" class="mt-3 bg-white border border-amber-200/80 rounded-2xl p-3.5 flex items-center justify-between gap-3 shadow-sm">
+        <div class="flex items-center gap-3 min-w-0">
+          <div class="w-9 h-9 rounded-xl bg-amber-50 text-amber-700 border border-amber-200 flex items-center justify-center shrink-0">
+            <i data-lucide="wifi" class="w-4 h-4"></i>
+          </div>
+          <div class="min-w-0">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-stone-400">Free Dining Wi-Fi</div>
+            <div class="text-xs font-bold text-stone-800 truncate">
+              <span id="display-wifi-ssid">AyodhyaVeg_Guest</span> •
+              <span id="display-wifi-pass" class="font-mono text-emerald-700">Ayodhya@Pune</span>
+            </div>
+          </div>
+        </div>
+        <button type="button" onclick="copyWifiPassword()" class="shrink-0 bg-stone-900 hover:bg-stone-800 text-white text-xs font-semibold px-3 py-2 rounded-xl flex items-center gap-1.5 transition active:scale-95">
+          <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+          <span>Copy</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. INTERACTIVE DIGITAL MENU SECTION                                   -->
+    <!-- ===================================================================== -->
+    <section id="digital-menu-section" class="px-4 mt-7 pt-2">
+      <div class="flex items-end justify-between gap-2 mb-3">
+        <div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <h2 class="font-serif text-xl font-extrabold text-stone-900">Digital Menu</h2>
+            <span class="bg-emerald-100 text-emerald-800 border border-emerald-200 text-[10px] font-bold px-2 py-0.5 rounded-full">
+              Updated Menu
+            </span>
+          </div>
+          <p class="text-xs text-stone-500 mt-0.5">Freshly prepared pure-vegetarian delicacies</p>
+        </div>
+        <span id="menu-count-badge" class="text-[11px] font-semibold text-stone-400 shrink-0"></span>
+      </div>
+
+      <!-- Live Search Bar -->
+      <div class="relative mb-3">
+        <i data-lucide="search" class="w-4 h-4 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+        <input type="text" id="menu-search-input" oninput="handleMenuFilter()" placeholder="Search dosa, pav bhaji, paneer, pizza, biryani, mastani..." class="w-full bg-white border border-stone-200 rounded-2xl pl-10 pr-9 py-2.5 text-xs text-stone-800 placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-amber-500 shadow-sm">
+        <button id="clear-search-btn" type="button" onclick="clearMenuSearch()" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-stone-400 hover:text-stone-600">
+          <i data-lucide="x-circle" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <!-- Clean Horizontally Scrollable Category Filter Pills -->
+      <div id="category-tabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2 mb-1.5"></div>
+
+      <!-- Quick Taste & Temperature Filter Chips -->
+      <div id="taste-tabs" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-2 mb-2"></div>
+
+      <!-- Active Category Banner (Shows category name + bracketed idea neatly) -->
+      <div id="active-category-banner" class="hidden bg-amber-50/90 border border-amber-200/80 rounded-2xl px-3.5 py-2.5 mb-3"></div>
+
+      <!-- Dish Cards Container -->
+      <div id="menu-items-container" class="space-y-2.5"></div>
+
+      <!-- Empty Search State -->
+      <div id="menu-empty-state" class="hidden bg-white border border-stone-200 rounded-2xl p-6 text-center my-2">
+        <p class="text-sm font-bold text-stone-700">No dishes matched your search</p>
+        <p class="text-xs text-stone-500 mt-1">Try searching for Dosa, Pav Bhaji, Paneer, Pizza, or Biryani.</p>
+        <button type="button" onclick="clearMenuSearch()" class="mt-3 bg-amber-600 text-white text-xs font-semibold px-4 py-2 rounded-xl">
+          Show Full Menu
+        </button>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5. RESTAURANT DETAILS CARD AT BOTTOM                                  -->
+    <!-- ===================================================================== -->
+    <section class="px-4 mt-7">
+      <div class="bg-white rounded-3xl p-5 border border-amber-100 shadow-sm space-y-4">
+        <div class="flex items-center justify-between border-b border-stone-100 pb-3">
+          <div>
+            <h3 class="font-serif text-base font-extrabold text-stone-900">Ayodhya Veg</h3>
+            <p class="text-[11px] text-emerald-700 font-semibold">Pure Veg Family Restaurant</p>
+          </div>
+          <span class="veg-badge" title="100% Pure Vegetarian"></span>
+        </div>
+
+        <div class="space-y-3 text-xs">
+          <!-- Address -->
+          <div class="flex items-start gap-3">
+            <div class="w-8 h-8 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center shrink-0 mt-0.5">
+              <i data-lucide="map-pin" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <div class="font-bold text-stone-800">Address</div>
+              <p class="text-stone-600 mt-0.5 leading-relaxed">Vakil Nagar, Erandwane, Pune, Maharashtra</p>
+              <a href="https://maps.app.goo.gl/4v758ufW66zVrhab6" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-amber-700 font-bold mt-1 hover:underline">
+                <span>Open in Google Maps</span>
+                <i data-lucide="external-link" class="w-3 h-3"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Phone -->
+          <div class="flex items-start gap-3">
+            <div class="w-8 h-8 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center shrink-0">
+              <i data-lucide="phone" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <div class="font-bold text-stone-800">Phone &amp; Table Booking</div>
+              <a href="tel:+919730207078" class="text-stone-600 hover:text-emerald-700 font-semibold mt-0.5 block">
+                097302 07078
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="text-center text-[11px] text-stone-400 mt-5">
+        Tap your table's NFC card anytime for Menu, Wi-Fi &amp; Reviews
+      </p>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- FLOATING BOTTOM REVIEW + MENU BAR                                     -->
+    <!-- ===================================================================== -->
+    <div class="fixed bottom-3 left-1/2 -translate-x-1/2 w-[calc(100%-1.5rem)] max-w-[420px] z-30">
+      <div class="bg-stone-900/95 backdrop-blur-md text-white p-2 rounded-2xl shadow-xl border border-white/10 flex items-center gap-2">
+        <a href="#digital-menu-section" class="flex-1 py-2.5 px-3 rounded-xl bg-white/10 hover:bg-white/15 text-xs font-bold text-center transition flex items-center justify-center gap-1.5">
+          <i data-lucide="utensils-crossed" class="w-3.5 h-3.5 text-amber-400"></i>
+          <span>Menu</span>
+        </a>
+        <a href="https://search.google.com/local/writereview?placeid=ChIJ_YC3m3m_wjsRiQyTt5DW4yg" target="_blank" rel="noopener noreferrer" class="flex-[1.5] py-2.5 px-4 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-stone-950 text-xs font-extrabold text-center transition flex items-center justify-center gap-1.5 shadow-sm">
+          <span>★ Rate on Google</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- TOAST FEEDBACK BANNER                                                 -->
+    <!-- ===================================================================== -->
+    <div id="toast-banner" class="hidden fixed top-14 left-1/2 -translate-x-1/2 z-50 bg-stone-900 text-white text-xs font-semibold px-4 py-2.5 rounded-full shadow-xl border border-stone-700 flex items-center gap-2">
+      <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
+      <span id="toast-text">Action completed!</span>
+    </div>
+
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- APPLICATION LOGIC & COMPLETE AYODHYA VEG MENU DATA                      -->
+  <!-- ======================================================================= -->
+  <script>
+    const categoryInfo = {
+      "All": "",
+      "Refreshers": "Cold drinks, tea, coffee & coolers",
+      "Snacks (8 am to 11 pm)": "Light bites & South Indian breakfast, 8 am–11 pm",
+      "Dosa & Uttappas": "Crispy rice crepes & savory pancakes",
+      "Sandwiches": "Toasted, grilled sandwiches & burgers",
+      "Pakodas": "Crispy fried fritters & cutlets",
+      "Pizza": "Baked veg & cheese pizzas",
+      "Pav Bhaji (12 pm to 11 pm)": "Spiced mashed veg curry with buttered pav, 12 pm–11 pm",
+      "Papad": "Crispy roasted, fried & masala papad",
+      "Salad & Raita": "Fresh salads & spiced yogurt sides",
+      "Soup": "Hot vegetarian starters & broths",
+      "Chinese Starters": "Crispy Indo-Chinese appetizers",
+      "Tandoor Starters": "Clay-oven grilled tikkas & kababs",
+      "Punjabi": "Classic North Indian curries & dals",
+      "Ayodhya Special Veg": "Chef's signature rich gravies",
+      "Continental": "Baked veg, pasta & continental classics",
+      "Thai Curry": "Fragrant coconut-based Thai curries",
+      "Sizzler": "Hot sizzling platters",
+      "Chinese Rice & Noodles": "Wok-tossed fried rice & hakka noodles",
+      "Tandoor": "Clay-oven rotis, naans & parathas",
+      "Veg Thali": "Complete balanced meal platter, 11 am–3:30 pm",
+      "Rice": "Steamed rice, pulav, khichadi & biryani",
+      "Fresh Fruit Juice": "Chilled seasonal & classic juices",
+      "Mocktails": "Refreshing non-alcoholic coolers",
+      "Mastani": "Pune's thick milkshake with ice cream & dry fruits",
+      "Milk Shakes": "Creamy fruit & classic shakes",
+      "Falooda": "Chilled rose milk dessert with vermicelli & ice cream",
+      "Ice Cream": "Baskin Robbins scoops & sundaes",
+      "Desserts": "Fruit salads, halwa & gulab jamun",
+      "Special Dry Fruit Milk Shakes": "Rich nut & dry-fruit shakes",
+      "Kaju Milk Shakes Desserts": "Loaded signature ice cream desserts"
+    };
+
+    const categories = Object.keys(categoryInfo);
+
+    const wifiConfig = {
+      ssid: "AyodhyaVeg_Guest",
+      pass: "Ayodhya@Pune"
+    };
+
+    // Format: [category, name, price, optional badge, optional custom desc]
+    const rawMenu = [
+      // Refreshers
+      ["Refreshers", "Special Tea", 40],
+      ["Refreshers", "Filter Coffee", 60],
+      ["Refreshers", "Ness Coffee", 70],
+      ["Refreshers", "Hot Chocolate", 80],
+      ["Refreshers", "Milk Glass", 80],
+      ["Refreshers", "Fresh Lime Soda", 60],
+      ["Refreshers", "Fresh Lime Water", 50],
+      ["Refreshers", "Ginger Lemon Soda", 60],
+      ["Refreshers", "Ginger Lemon Water", 50],
+      ["Refreshers", "Lassi Sweet / Salt", 110],
+      ["Refreshers", "Jal Jeera Water", 60],
+      ["Refreshers", "Jal Jeera With Soda", 80],
+      ["Refreshers", "Masala Butter Milk", 80],
+      ["Refreshers", "Mango Lassi", 140],
+      ["Refreshers", "Cold Drinks", 40],
+      ["Refreshers", "Mineral Water", 25],
+
+      // Snacks (8 am to 11 pm)
+      ["Snacks (8 am to 11 pm)", "Upma", 80],
+      ["Snacks (8 am to 11 pm)", "Sheera", 100],
+      ["Snacks (8 am to 11 pm)", "Steam Idli (Chatni & Sambar)", 90],
+      ["Snacks (8 am to 11 pm)", "Idli Wada", 100],
+      ["Snacks (8 am to 11 pm)", "Idli Fry", 100],
+      ["Snacks (8 am to 11 pm)", "Idli With Butter", 120],
+      ["Snacks (8 am to 11 pm)", "Dahi Idli", 120],
+      ["Snacks (8 am to 11 pm)", "Dahi Wada", 140],
+      ["Snacks (8 am to 11 pm)", "Medu Wada", 100],
+      ["Snacks (8 am to 11 pm)", "Potato Wada", 90],
+      ["Snacks (8 am to 11 pm)", "Misal Pav", 100],
+      ["Snacks (8 am to 11 pm)", "Sabudana Wada / Khichadi", 100],
+      ["Snacks (8 am to 11 pm)", "Kachori", 110],
+      ["Snacks (8 am to 11 pm)", "Upavasa Dosa", 120],
+      ["Snacks (8 am to 11 pm)", "Pohe", 70],
+
+      // Dosa & Uttappas
+      ["Dosa & Uttappas", "Plain Dosa", 110],
+      ["Dosa & Uttappas", "Masala Dosa", 130, "Popular"],
+      ["Dosa & Uttappas", "Ayodhya Spl. Masala Dosa", 190, "Chef Special"],
+      ["Dosa & Uttappas", "Cheese Sada Dosa", 160],
+      ["Dosa & Uttappas", "Cheese Masala Dosa", 170],
+      ["Dosa & Uttappas", "Rawa Sada Dosa", 130],
+      ["Dosa & Uttappas", "Rawa Masala Dosa", 150],
+      ["Dosa & Uttappas", "Mysore Masala Dosa", 150, "Bestseller"],
+      ["Dosa & Uttappas", "Mysore Sada Dosa", 130],
+      ["Dosa & Uttappas", "Mysore Cheese Masala Dosa", 180],
+      ["Dosa & Uttappas", "Onion Rawa Sada Dosa", 140],
+      ["Dosa & Uttappas", "Onion Rawa Masala Dosa", 160],
+      ["Dosa & Uttappas", "Paper Sada Dosa", 180],
+      ["Dosa & Uttappas", "Paper Masala Dosa", 200],
+      ["Dosa & Uttappas", "Ghee Dosa", 160],
+      ["Dosa & Uttappas", "Cut Dosa", 160],
+      ["Dosa & Uttappas", "Set Dosa", 140],
+      ["Dosa & Uttappas", "Palak Dosa", 140],
+      ["Dosa & Uttappas", "Cheese Chilly Dosa", 170],
+      ["Dosa & Uttappas", "Sezwan Dosa", 160],
+      ["Dosa & Uttappas", "Paneer Chilly Dosa", 190],
+      ["Dosa & Uttappas", "Plain Uttappa", 140],
+      ["Dosa & Uttappas", "Onion Uttappa", 150],
+      ["Dosa & Uttappas", "Cheese Onion Uttappa", 170],
+      ["Dosa & Uttappas", "Masala Uttappa", 160],
+      ["Dosa & Uttappas", "Coconut Uttappa", 150],
+      ["Dosa & Uttappas", "Cheese Uttappa", 170],
+      ["Dosa & Uttappas", "Tomato Plain Uttappa", 140],
+      ["Dosa & Uttappas", "Tomato Onion Uttappa", 150],
+      ["Dosa & Uttappas", "Tomato Omlet", 140],
+      ["Dosa & Uttappas", "Puri Bhaji", 130],
+      ["Dosa & Uttappas", "Extra Puri (4 Nos.)", 60],
+
+      // Sandwiches
+      ["Sandwiches", "Bread Butter", 65],
+      ["Sandwiches", "Toast Butter", 70],
+      ["Sandwiches", "Veg Toast Sandwich", 115],
+      ["Sandwiches", "Veg Sandwich", 95],
+      ["Sandwiches", "Cheese Sandwich", 140],
+      ["Sandwiches", "Veg Cheese Sandwich", 150],
+      ["Sandwiches", "Cheese Toast Sandwich", 160],
+      ["Sandwiches", "Cheese Chilly Toast", 160],
+      ["Sandwiches", "Jam Sandwich / Chutney Sandwich", 120],
+      ["Sandwiches", "Garlic Bread / Jam Toast Sandwich", 120],
+      ["Sandwiches", "Garlic Bread With Cheese", 150],
+      ["Sandwiches", "Veg Grilled Sandwich", 160],
+      ["Sandwiches", "Cheese Grilled Sandwich", 190],
+      ["Sandwiches", "Veg Club Sandwich", 180],
+      ["Sandwiches", "Veg Cheese Grilled Sandwich", 190],
+      ["Sandwiches", "Cheese Club Sandwich", 190],
+      ["Sandwiches", "Veg Burger", 130],
+      ["Sandwiches", "Cheese Burger", 160],
+      ["Sandwiches", "Veg Cheese Burger", 170],
+      ["Sandwiches", "Bread Slice (2 Pcs)", 25],
+      ["Sandwiches", "Extra Butter", 40],
+      ["Sandwiches", "Extra Cheese", 80],
+
+      // Pakodas
+      ["Pakodas", "Onion Pakoda", 130],
+      ["Pakodas", "Paneer Pakoda", 200],
+      ["Pakodas", "Mushroom Pakoda", 180],
+      ["Pakodas", "Mix Veg Pakoda", 130],
+      ["Pakodas", "Cheese Pakoda", 230],
+      ["Pakodas", "Finger Chips", 130],
+      ["Pakodas", "Veg Cutlet", 130],
+      ["Pakodas", "Hara Bhara Kabab", 260],
+
+      // Pizza
+      ["Pizza", "Veg Pizza", 270],
+      ["Pizza", "Cheese Pizza", 290],
+      ["Pizza", "Onion Cheese Pizza", 290],
+      ["Pizza", "Mushroom Pizza", 290],
+      ["Pizza", "Ayodhya Special Pizza", 310, "Chef Special"],
+      ["Pizza", "Cheese Onion Capsicum Pizza", 300],
+
+      // Pav Bhaji (12 pm to 11 pm)
+      ["Pav Bhaji (12 pm to 11 pm)", "Amul Pav Bhaji", 160, "Popular"],
+      ["Pav Bhaji (12 pm to 11 pm)", "Cheese Pav Bhaji", 190],
+      ["Pav Bhaji (12 pm to 11 pm)", "Khada Pav Bhaji", 180],
+      ["Pav Bhaji (12 pm to 11 pm)", "Ayodhya Special Pav Bhaji", 210, "Chef Special"],
+      ["Pav Bhaji (12 pm to 11 pm)", "Masala Pav Bhaji", 190],
+      ["Pav Bhaji (12 pm to 11 pm)", "Jain Pav Bhaji", 170],
+      ["Pav Bhaji (12 pm to 11 pm)", "Paneer Pav Bhaji", 200],
+      ["Pav Bhaji (12 pm to 11 pm)", "Mushroom Pav Bhaji", 200],
+      ["Pav Bhaji (12 pm to 11 pm)", "Masala Pav", 100],
+      ["Pav Bhaji (12 pm to 11 pm)", "Idli Masala Fry", 140],
+      ["Pav Bhaji (12 pm to 11 pm)", "Bhaji Only", 130],
+      ["Pav Bhaji (12 pm to 11 pm)", "Extra Pav", 45],
+      ["Pav Bhaji (12 pm to 11 pm)", "Single Pav", 25],
+      ["Pav Bhaji (12 pm to 11 pm)", "Tawa Pulav (12 pm to 11 pm)", 280],
+
+      // Papad
+      ["Papad", "Masala Papad", 65],
+      ["Papad", "Fried Papad", 45],
+      ["Papad", "Roasted Papad", 35],
+
+      // Salad & Raita
+      ["Salad & Raita", "Green Salad", 110],
+      ["Salad & Raita", "Tomato Onion Salad", 110],
+      ["Salad & Raita", "Veg / Aloo / Bundi Raita", 120],
+      ["Salad & Raita", "Onion / Tomato Raita", 120],
+      ["Salad & Raita", "Kashmiri Raita", 130],
+      ["Salad & Raita", "Pineapple Raita", 130],
+      ["Salad & Raita", "Cheese Cherry Pineapple", 190],
+
+      // Soup
+      ["Soup", "Cream Of Tomato Soup", 150],
+      ["Soup", "Minestrone Soup", 160],
+      ["Soup", "Cream Of Veg Soup", 150],
+      ["Soup", "Sweet Corn Veg Soup", 160],
+      ["Soup", "Sweet Corn Plain Soup", 150],
+      ["Soup", "Veg Manchow Soup", 160],
+      ["Soup", "Hot & Sour Veg Soup", 160],
+      ["Soup", "Cream Of Mushroom Soup", 160],
+      ["Soup", "Lemon Coriander Soup", 150],
+      ["Soup", "Veg Clear Soup", 150],
+      ["Soup", "Baby Corn Manchow Soup", 160],
+      ["Soup", "Cream Of Palak Soup", 160],
+      ["Soup", "Veg Noodle Soup", 150],
+
+      // Chinese Starters
+      ["Chinese Starters", "Veg Manchurian Dry / Gravy", 250],
+      ["Chinese Starters", "Veg 65 Dry", 260],
+      ["Chinese Starters", "Honey Potato Chilly", 260],
+      ["Chinese Starters", "Veg Crispy", 270, "Popular"],
+      ["Chinese Starters", "Veg Spring Roll", 260],
+      ["Chinese Starters", "Gobi Manchurian", 250],
+      ["Chinese Starters", "Mix Manchurian Dry", 300],
+      ["Chinese Starters", "Mushroom Manchurian Dry", 280],
+      ["Chinese Starters", "Gobi 65 Dry", 260],
+      ["Chinese Starters", "Veg American Chopsuey", 280],
+      ["Chinese Starters", "Baby Corn Manchurian", 280],
+      ["Chinese Starters", "Baby Corn Paneer Manchurian", 300],
+      ["Chinese Starters", "Mushroom Crispy", 280],
+      ["Chinese Starters", "Mushroom 65 Dry", 280],
+      ["Chinese Starters", "Paneer Dragon", 290],
+      ["Chinese Starters", "Paneer 65 Dry", 290],
+      ["Chinese Starters", "Paneer Chilly Dry", 290],
+      ["Chinese Starters", "Paneer Manchurian", 290],
+      ["Chinese Starters", "Paneer Spring Roll", 290],
+      ["Chinese Starters", "Paneer Satay", 290],
+      ["Chinese Starters", "Paneer in Red Pepper", 300],
+      ["Chinese Starters", "Paneer Crispy", 300],
+      ["Chinese Starters", "Babycorn Crispy", 300],
+      ["Chinese Starters", "Mushroom Chilli", 290],
+      ["Chinese Starters", "Spicy Mushroom", 290],
+      ["Chinese Starters", "Gobi Lollypop", 270],
+      ["Chinese Starters", "Chinese Platter", 570],
+      ["Chinese Starters", "Paneer Hot Pan", 300],
+      ["Chinese Starters", "Veg Hot Pan", 280],
+
+      // Tandoor Starters
+      ["Tandoor Starters", "Paneer Tikka Dry", 290, "Popular"],
+      ["Tandoor Starters", "Paneer Angara Tikka", 300],
+      ["Tandoor Starters", "Paneer Banjara Tikka", 300],
+      ["Tandoor Starters", "Paneer Lasooni Tikka", 300],
+      ["Tandoor Starters", "Paneer Chatpata Tikka", 300],
+      ["Tandoor Starters", "Gobi Tikka", 260],
+      ["Tandoor Starters", "Aloo Tikka", 240],
+      ["Tandoor Starters", "Paneer Sultan", 300],
+      ["Tandoor Starters", "Paneer Pahadi", 300],
+      ["Tandoor Starters", "Paneer Ajwaini Tikka", 300],
+      ["Tandoor Starters", "Paneer Malwani Tikka", 300],
+      ["Tandoor Starters", "Mushroom Kalimiri Tikka", 300],
+      ["Tandoor Starters", "Mushroom Tikka Dry", 300],
+      ["Tandoor Starters", "Pudina Gobi Tikka", 260],
+      ["Tandoor Starters", "Paneer Malai Tikka", 300],
+      ["Tandoor Starters", "Paneer Sholay Kabab", 300],
+      ["Tandoor Starters", "Paneer Kalimiri Tikka", 300],
+      ["Tandoor Starters", "Mushroom Navabi Tikka", 300],
+      ["Tandoor Starters", "Baby Corn Tikka", 290],
+      ["Tandoor Starters", "Tandoori Platter", 590],
+      ["Tandoor Starters", "Veg Sheek Kabab", 260],
+
+      // Punjabi
+      ["Punjabi", "Aloo Mutter", 240],
+      ["Punjabi", "Aloo Palak", 240],
+      ["Punjabi", "Tomato Bharta / Fry", 240],
+      ["Punjabi", "Baingan Masala / Bartha", 230],
+      ["Punjabi", "Bharleli Vangi", 230],
+      ["Punjabi", "Channa Masala", 250],
+      ["Punjabi", "Bhendi Masala / Fry", 250],
+      ["Punjabi", "Mix Veg", 260],
+      ["Punjabi", "Green Peas Curry", 250],
+      ["Punjabi", "Dal Palak", 190],
+      ["Punjabi", "Lasooni Veg Tawa", 270],
+      ["Punjabi", "Lasooni Paneer Tawa", 290],
+      ["Punjabi", "Lasooni Baby Corn Tawa", 290],
+      ["Punjabi", "Sev Bhaji", 250],
+      ["Punjabi", "Shahi Paneer Dingri Mutter", 300],
+      ["Punjabi", "Makai Mirch Masala", 270],
+      ["Punjabi", "Mushroom Tawa Veg", 300],
+      ["Punjabi", "Paneer Lajawab", 300],
+      ["Punjabi", "Veg Amritsari", 280],
+      ["Punjabi", "Veg Shabnam", 280],
+      ["Punjabi", "Paneer Masala", 300],
+      ["Punjabi", "Palak Paneer", 270],
+      ["Punjabi", "Paneer Butter Masala", 300, "Bestseller"],
+      ["Punjabi", "Paneer Tikka Masala", 300, "Bestseller"],
+      ["Punjabi", "Paneer Kadai", 300],
+      ["Punjabi", "Paneer Handi", 310],
+      ["Punjabi", "Paneer Mushroom", 300],
+      ["Punjabi", "Paneer 65 Masala", 300],
+      ["Punjabi", "Paneer Rajwadi", 300],
+      ["Punjabi", "Paneer Tawa", 310],
+      ["Punjabi", "Paneer Banjara Masala", 310],
+      ["Punjabi", "Paneer Lasooni", 310],
+      ["Punjabi", "Paneer Mutter", 290],
+      ["Punjabi", "Paneer Bhurji", 310],
+      ["Punjabi", "Paneer Laziz", 300],
+      ["Punjabi", "Paneer Jalfraizee", 300],
+      ["Punjabi", "Veg Jalfraizee", 280],
+      ["Punjabi", "Veg Handi", 280],
+      ["Punjabi", "Veg Kadai", 280],
+      ["Punjabi", "Veg Kheema", 270],
+      ["Punjabi", "Veg Bahar", 280],
+      ["Punjabi", "Veg Chili Mili", 280],
+      ["Punjabi", "Veg Makhanwala", 280],
+      ["Punjabi", "Veg Bhuna", 280],
+      ["Punjabi", "Veg Pahadi", 280],
+      ["Punjabi", "Lasooni Methi", 270],
+      ["Punjabi", "Veg 65 Masala", 290],
+      ["Punjabi", "Veg Maratha", 290],
+      ["Punjabi", "Veg Himalaya", 290],
+      ["Punjabi", "Veg Rim Zim", 290],
+      ["Punjabi", "Paneer Khajana", 320],
+      ["Punjabi", "Veg Kolhapuri", 270, "Spicy"],
+      ["Punjabi", "Veg Diwani Handi", 280],
+      ["Punjabi", "Veg Hydrabadi", 280],
+      ["Punjabi", "Veg Hariyali", 280],
+      ["Punjabi", "Veg Mughlai", 280],
+      ["Punjabi", "Mushroom Butter Masala", 300],
+      ["Punjabi", "Mushroom Kadai", 300],
+      ["Punjabi", "Palak Mushroom", 260],
+      ["Punjabi", "Mushroom Bhurji", 300],
+      ["Punjabi", "Peas Mushroom Masala", 280],
+      ["Punjabi", "Baby Corn Mushroom Masala", 290],
+      ["Punjabi", "Malai Kofta Curry", 310],
+      ["Punjabi", "Malai Methi Mutter", 300],
+      ["Punjabi", "Navaratna Kurma", 310],
+      ["Punjabi", "Dum Aloo Kashmiri / Panjabi", 290],
+      ["Punjabi", "Baby Corn Handi", 290],
+      ["Punjabi", "Baby Corn Kadai", 290],
+      ["Punjabi", "Baby Corn Palak", 270],
+      ["Punjabi", "Baby Corn Jalfrezi", 270],
+      ["Punjabi", "Dal Fry", 160],
+      ["Punjabi", "Dal Tadka", 180],
+      ["Punjabi", "Dal Makhani", 200],
+
+      // Ayodhya Special Veg
+      ["Ayodhya Special Veg", "Ayodhya Sp Veg", 350, "Chef Special"],
+      ["Ayodhya Special Veg", "Veg Kala Masala", 300],
+      ["Ayodhya Special Veg", "Paneer Kala Masala", 320],
+      ["Ayodhya Special Veg", "Special Vegetable Kofta", 300],
+      ["Ayodhya Special Veg", "Spl Kaju Masala", 340],
+      ["Ayodhya Special Veg", "Spl Kadai Kaju", 340],
+      ["Ayodhya Special Veg", "Special Tawa Veg", 310],
+      ["Ayodhya Special Veg", "Paneer Mumtaz", 330],
+      ["Ayodhya Special Veg", "Lasooni Mushroom Tawa", 310],
+      ["Ayodhya Special Veg", "Veg Dilruba", 320],
+      ["Ayodhya Special Veg", "Paneer Dilruba", 330],
+      ["Ayodhya Special Veg", "Paneer Achari", 320],
+      ["Ayodhya Special Veg", "Paneer Lababdar", 330],
+      ["Ayodhya Special Veg", "Veg Nargisi Kofta", 300],
+      ["Ayodhya Special Veg", "Mushroom Do Pyaza", 310],
+      ["Ayodhya Special Veg", "Veg Patiyala", 320],
+      ["Ayodhya Special Veg", "Paneer Basket", 340],
+      ["Ayodhya Special Veg", "Mushroom Basket", 340],
+      ["Ayodhya Special Veg", "Baby Corn Basket", 340],
+
+      // Continental
+      ["Continental", "Baked Veg", 310],
+      ["Continental", "Cheese Mocino", 320],
+      ["Continental", "Pasta Red / White", 310],
+      ["Continental", "Baked Corn With Capsicum", 310],
+      ["Continental", "Veg Augratin", 310],
+      ["Continental", "Spaghetti Neapolitan", 310],
+      ["Continental", "Boiled Veg", 190],
+
+      // Thai Curry
+      ["Thai Curry", "Thai Red / Green Curry", 310],
+      ["Thai Curry", "Thai Yellow Curry", 310],
+      ["Thai Curry", "Veg Hunan Sauce", 310],
+      ["Thai Curry", "Veg Oriental Sauce", 310],
+      ["Thai Curry", "Veg Spinach Rinding", 310],
+
+      // Sizzler
+      ["Sizzler", "Chinese Sizzler", 410],
+      ["Sizzler", "Paneer Shashlik", 410],
+
+      // Chinese Rice & Noodles
+      ["Chinese Rice & Noodles", "Veg Fried Rice", 240],
+      ["Chinese Rice & Noodles", "Veg Noodle Fried Rice", 250],
+      ["Chinese Rice & Noodles", "Veg Manchurian Fried Rice", 300],
+      ["Chinese Rice & Noodles", "Veg Schezwan Fried Rice", 260],
+      ["Chinese Rice & Noodles", "Veg Schezwan Noodles Fried Rice", 260],
+      ["Chinese Rice & Noodles", "Mushroom Fried Rice", 260],
+      ["Chinese Rice & Noodles", "Mushroom Noodles Fried Rice", 260],
+      ["Chinese Rice & Noodles", "Hong Kong Fried Rice", 260],
+      ["Chinese Rice & Noodles", "Chinese Fried Rice", 240],
+      ["Chinese Rice & Noodles", "Singapuri Fried Rice", 260],
+      ["Chinese Rice & Noodles", "Burnt Garlic Fried Rice", 260],
+      ["Chinese Rice & Noodles", "Burnt Garlic Noodles Fried Rice", 270],
+      ["Chinese Rice & Noodles", "Singapuri Noodle", 260],
+      ["Chinese Rice & Noodles", "Hong Kong Noodles", 260],
+      ["Chinese Rice & Noodles", "Triple Schezwan Fried Rice", 270],
+      ["Chinese Rice & Noodles", "Veg Hakka Noodle", 260],
+      ["Chinese Rice & Noodles", "Paneer Fried Rice", 280],
+
+      // Tandoor
+      ["Tandoor", "Roti (Wheat)", 35],
+      ["Tandoor", "Butter Roti", 45],
+      ["Tandoor", "Paratha", 45],
+      ["Tandoor", "Butter Paratha", 55],
+      ["Tandoor", "Naan", 45],
+      ["Tandoor", "Butter Naan", 55],
+      ["Tandoor", "Garlic Naan", 75],
+      ["Tandoor", "Butter Garlic Naan", 85, "Popular"],
+      ["Tandoor", "Kulcha", 45],
+      ["Tandoor", "Onion Kulcha", 75],
+      ["Tandoor", "Butter Kulcha", 55],
+      ["Tandoor", "Stuffed Kulcha", 95],
+      ["Tandoor", "Butter Chapati", 25],
+      ["Tandoor", "Tandoori Basket", 390],
+      ["Tandoor", "Aloo Paratha", 120],
+      ["Tandoor", "Stuffed Paratha", 120],
+      ["Tandoor", "Methi Paratha", 120],
+      ["Tandoor", "Paneer Paratha", 170],
+      ["Tandoor", "Cheese Garlic Naan", 170],
+
+      // Veg Thali
+      ["Veg Thali", "Veg Thali (11 am to 3.30 pm)", 200, "Lunch Special"],
+
+      // Rice
+      ["Rice", "Steam Rice", "80/130", "", "Soft steamed long-grain basmati rice (Half / Full)"],
+      ["Rice", "Jeera Rice", "100/170", "", "Fluffy basmati rice tempered with cumin seeds (Half / Full)"],
+      ["Rice", "Dal Khichadi", 210],
+      ["Rice", "Khichadi Kadi", 220],
+      ["Rice", "Curd Rice", 200],
+      ["Rice", "Veg Pulav / Peas Pulav", 240],
+      ["Rice", "Palak Pulav / Pudina Pulav", 240],
+      ["Rice", "Paneer Pulav", 280],
+      ["Rice", "Mushroom / Baby Corn Biryani", 280],
+      ["Rice", "Veg Biryani", 260, "Bestseller"],
+      ["Rice", "Veg Maratha Biryani", 270],
+      ["Rice", "Veg Kashmiri Pulav", 280],
+      ["Rice", "Veg Cheese Pulav", 300],
+      ["Rice", "Palak Khichadi", 210],
+      ["Rice", "Palak Pulav", 210],
+
+      // Fresh Fruit Juice
+      ["Fresh Fruit Juice", "Apple Fruit", 150],
+      ["Fresh Fruit Juice", "Orange Fruit", 150],
+      ["Fresh Fruit Juice", "Sweet Lime Fruit", 150],
+      ["Fresh Fruit Juice", "Mango Fruit", 150],
+      ["Fresh Fruit Juice", "Ganga Jamuna Fruit", 150],
+      ["Fresh Fruit Juice", "Pineapple Fruit", 150],
+      ["Fresh Fruit Juice", "Watermelon Fruit", 150],
+      ["Fresh Fruit Juice", "Mixed Fruit", 150],
+
+      // Mocktails
+      ["Mocktails", "Fruit Punch", 210, "", "Mango pulp, orange juice, roohafza, pineapple juice, vanilla ice cream & sweet lime"],
+      ["Mocktails", "Fruit Mocktail", 210, "", "Syrup, vanilla ice cream & fresh fruit"],
+      ["Mocktails", "Real Fantasy", 210, "", "Pineapple juice, strawberry crush, vanilla ice cream & soda"],
+      ["Mocktails", "Cindrella", 210, "", "Pineapple juice, orange juice, khus syrup, vanilla ice cream & roohafza"],
+      ["Mocktails", "Pinacoloda", 210, "", "Vanilla ice cream, pineapple juice & fresh cream"],
+      ["Mocktails", "Special Mocktail", 240, "Special", "Sweet lime juice, 2 kesar pista ice cream, 1 strawberry ice cream, cashewnuts & roohafza syrup"],
+      ["Mocktails", "Virgin Mojito", 210, "", "Mint, fresh lime, sugar syrup & sparkling soda"],
+      ["Mocktails", "Blu Logan", 210, "", "Lemon juice, mint, blue curacao syrup & soda"],
+
+      // Mastani
+      ["Mastani", "Special Mango Mastani", 230, "Pune Special"],
+      ["Mastani", "Chikku Mastani", 220],
+      ["Mastani", "Strawberry Mastani", 210],
+      ["Mastani", "Kulfi Mastani", 210],
+
+      // Milk Shakes
+      ["Milk Shakes", "Apple Milk Shake", 170],
+      ["Milk Shakes", "Vanilla Milk Shake", 170],
+      ["Milk Shakes", "Mango Milk Shake", 180],
+      ["Milk Shakes", "Rose Milk Shake", 160],
+      ["Milk Shakes", "Pineapple Milk Shake", 170],
+      ["Milk Shakes", "Milk Shake Thandai", 170],
+      ["Milk Shakes", "Banana Milk Shake", 160],
+      ["Milk Shakes", "Strawberry Milk Shake", 160],
+      ["Milk Shakes", "Sitaphal Milk Shake (As Per Season)", 180],
+      ["Milk Shakes", "Kesar Thandai Milk Shake", 180],
+      ["Milk Shakes", "Cold Coffee", 130],
+      ["Milk Shakes", "Cold Coffee With Ice Cream", 160],
+      ["Milk Shakes", "Chocolate Milk Shake", 160],
+
+      // Falooda
+      ["Falooda", "Kesar Falooda", 180],
+      ["Falooda", "Royal Falooda", 180],
+      ["Falooda", "Kulfi Falooda", 180],
+
+      // Ice Cream
+      ["Ice Cream", "Vanilla", 130],
+      ["Ice Cream", "Mango", 160],
+      ["Ice Cream", "Strawberry", 130],
+      ["Ice Cream", "Butter Scotch", 170],
+      ["Ice Cream", "Kesar Pista", 170],
+      ["Ice Cream", "Single Sundae", 190],
+      ["Ice Cream", "Double Sundae", 240],
+      ["Ice Cream", "Triple Sundae", 280],
+      ["Ice Cream", "Vanilla Sundae", 260],
+      ["Ice Cream", "Chocolate Sundae", 280],
+      ["Ice Cream", "Butterscotch Sundae", 290],
+
+      // Desserts
+      ["Desserts", "Fresh Fruit Salad", 150],
+      ["Desserts", "Fresh Fruit Salad With Cream", 160],
+      ["Desserts", "Fresh Fruit Salad With Ice Cream", 190],
+      ["Desserts", "Fresh Fruit Salad With Jelly", 160],
+      ["Desserts", "Gulab Jamun (2 Pcs)", 80],
+      ["Desserts", "Jelly", 110],
+      ["Desserts", "Jelly With Cream", 120],
+      ["Desserts", "Jelly Ice Cream", 170],
+
+      // Special Dry Fruit Milk Shakes
+      ["Special Dry Fruit Milk Shakes", "Badam Milk Shake", 200],
+      ["Special Dry Fruit Milk Shakes", "Badam Chocolate Milk Shake", 200],
+      ["Special Dry Fruit Milk Shakes", "Badam Keshar Pista Milk Shake", 200],
+      ["Special Dry Fruit Milk Shakes", "Pista Milk Shake", 200],
+      ["Special Dry Fruit Milk Shakes", "Mix Dry Fruit Milk Shake", 200],
+      ["Special Dry Fruit Milk Shakes", "Anjeer Milk Shake", 200],
+      ["Special Dry Fruit Milk Shakes", "Anjeer Shake", 200],
+      ["Special Dry Fruit Milk Shakes", "Kaju Shake", 210],
+
+      // Kaju Milk Shakes Desserts
+      ["Kaju Milk Shakes Desserts", "Black Forest Special", 270, "", "Chocolate cake, chocolate sauce, cream, fruit salad & dry fruits"],
+      ["Kaju Milk Shakes Desserts", "Volcano", 290, "", "Cut fruits, jelly, dry fruits, 3 ice cream scoops & silver leaf"],
+      ["Kaju Milk Shakes Desserts", "Banana Spirit", 280, "", "Banana, dry fruit, cream & 3 ice cream scoops"],
+      ["Kaju Milk Shakes Desserts", "Sizzling Brownie", 280, "Popular", "Brownie cake, hot chocolate sauce & vanilla ice cream"],
+      ["Kaju Milk Shakes Desserts", "Udupi Special Gad Bad", 290, "", "Vanilla, mango, strawberry, dry fruits, jelly & fresh fruits"],
+      ["Kaju Milk Shakes Desserts", "Ayodhya Special Faluda", 310, "Chef Special", "Kesar pista ice cream, rose syrup, kesar syrup, dry fruit, jelly, milk & sabja"],
+      ["Kaju Milk Shakes Desserts", "Choco Delight", 280, "", "Brownie cake, 2 vanilla ice cream scoops, cream, dry fruit & chocolate syrup"]
+    ];
+
+    const menuData = rawMenu.map((entry, idx) => ({
+      id: idx + 1,
+      category: entry[0],
+      name: entry[1],
+      price: entry[2],
+      badge: entry[3] || "",
+      desc: entry[4] || ""
+    }));
+
+    let activeCategory = "All";
+    let activeTaste = "All Tastes";
+    let searchQuery = "";
+
+    const tasteFilters = [
+      "All Tastes",
+      "Spicy",
+      "Medium / Mild",
+      "Sweet",
+      "Cold / Chilled",
+      "Hot"
+    ];
+
+    document.addEventListener("DOMContentLoaded", () => {
+      renderCategoryTabs();
+      renderTasteTabs();
+      renderMenuItems();
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+    });
+
+    // Returns a concise, appetizing basic idea for a dish (shown in brackets)
+    function getDishIdea(item) {
+      if (item.desc && item.desc.trim()) {
+        return item.desc.trim();
+      }
+      const n = item.name.toLowerCase();
+      const c = item.category;
+
+      if (c === "Refreshers") {
+        if (n.includes("tea")) return "Classic hot spiced Indian chai";
+        if (n.includes("filter coffee")) return "South Indian brewed coffee with frothed milk";
+        if (n.includes("ness coffee")) return "Instant hot milk coffee";
+        if (n.includes("hot chocolate")) return "Warm, rich creamy cocoa drink";
+        if (n.includes("milk glass")) return "Fresh warm or chilled milk";
+        if (n.includes("mango lassi")) return "Thick sweet yogurt drink blended with mango";
+        if (n.includes("lassi")) return "Churned sweet or salted yogurt drink";
+        if (n.includes("butter milk")) return "Cooling spiced chaas with herbs";
+        if (n.includes("jal jeera")) return "Tangy cumin-mint digestive cooler";
+        if (n.includes("lime soda") || n.includes("lemon soda")) return "Fizzy fresh lemon cooler";
+        if (n.includes("lime water") || n.includes("lemon water")) return "Refreshing fresh lemon drink";
+        if (n.includes("cold drinks")) return "Chilled aerated soft drink";
+        if (n.includes("mineral water")) return "Packaged drinking water";
+        return "Refreshing beverage";
+      }
+
+      if (c.startsWith("Snacks")) {
+        if (n.includes("upma")) return "Savory roasted semolina breakfast with veggies";
+        if (n.includes("sheera")) return "Sweet ghee-roasted semolina dessert";
+        if (n.includes("steam idli")) return "Soft steamed rice cakes with chutney & sambar";
+        if (n.includes("idli wada")) return "Steamed idli & crispy medu vada combo";
+        if (n.includes("idli fry")) return "Crispy fried idli tossed with mild spices";
+        if (n.includes("idli with butter")) return "Soft steamed idli topped with butter";
+        if (n.includes("dahi idli")) return "Soft idlis soaked in cool spiced yogurt";
+        if (n.includes("dahi wada")) return "Lentil fritters in sweet-spiced yogurt & chutney";
+        if (n.includes("medu wada")) return "Crispy savory urad dal donut fritters";
+        if (n.includes("potato wada")) return "Spiced mashed potato fritters";
+        if (n.includes("misal pav")) return "Spicy sprouted lentil curry with farsan & pav";
+        if (n.includes("sabudana")) return "Fasting special sago vada or khichadi";
+        if (n.includes("kachori")) return "Flaky fried pastry with spiced filling";
+        if (n.includes("upavasa dosa")) return "Light fasting special crisp dosa";
+        if (n.includes("pohe")) return "Flattened rice sautéed with onions & peanuts";
+        return "Freshly prepared light snack";
+      }
+
+      if (c === "Dosa & Uttappas") {
+        if (n.includes("puri bhaji")) return "Puffed fried wheat bread with spiced potato curry";
+        if (n.includes("extra puri")) return "Four crispy puffed wheat breads";
+        if (n.includes("tomato omlet")) return "Savory vegetarian chickpea-flour tomato pancake";
+        if (n.includes("uttap")) return "Thick soft savory rice pancake with toppings";
+        if (n.includes("masala dosa")) return "Crispy rice crepe with spiced potato filling";
+        if (n.includes("paper")) return "Extra-thin, giant crispy roasted dosa";
+        if (n.includes("rawa")) return "Lacy crispy semolina crepe";
+        if (n.includes("mysore")) return "Crisp dosa lined with spicy red chutney";
+        if (n.includes("set dosa")) return "Soft, spongy thick dosa set";
+        if (n.includes("ghee dosa")) return "Crisp golden dosa roasted in pure ghee";
+        if (n.includes("cut dosa")) return "Rolled stuffed dosa sliced into bite-sized pieces";
+        if (n.includes("palak dosa")) return "Crispy dosa infused with spinach";
+        if (n.includes("paneer chilly dosa")) return "Fusion dosa stuffed with spicy chilli paneer";
+        if (n.includes("sezwan dosa")) return "Crispy dosa layered with fiery Schezwan sauce";
+        if (n.includes("cheese")) return "Crispy crepe topped with melted cheese";
+        return "Crispy South Indian rice crepe with sambar & chutney";
+      }
+
+      if (c === "Sandwiches") {
+        if (n.includes("burger")) return "Soft toasted bun with crispy veg patty & sauces";
+        if (n.includes("garlic bread")) return "Toasted bread brushed with garlic butter & herbs";
+        if (n.includes("extra cheese")) return "Additional melted cheese topping";
+        if (n.includes("extra butter")) return "Additional butter portion";
+        if (n.includes("bread slice")) return "Two plain bread slices";
+        if (n.includes("club")) return "Multi-layered toasted sandwich with fresh veggies";
+        if (n.includes("grilled")) return "Crisp toasted & pressed sandwich with chutney";
+        if (n.includes("toast")) return "Golden toasted sandwich with veggies & spices";
+        return "Freshly prepared sandwich";
+      }
+
+      if (c === "Pakodas") {
+        if (n.includes("finger chips")) return "Crispy salted golden potato fries";
+        if (n.includes("cutlet")) return "Crisp crumbed spiced vegetable patty";
+        if (n.includes("hara bhara")) return "Pan-seared spinach, peas & potato patties";
+        return "Crispy deep-fried chickpea-batter fritters";
+      }
+
+      if (c === "Pizza") return "Baked crust topped with tangy sauce, melted cheese & veggies";
+
+      if (c.startsWith("Pav Bhaji")) {
+        if (n.includes("tawa pulav")) return "Spiced masala rice tossed on a buttered griddle";
+        if (n.includes("extra pav") || n.includes("single pav")) return "Soft butter-toasted bread roll";
+        if (n.includes("bhaji only")) return "Spiced mashed mixed vegetable curry";
+        if (n.includes("idli masala fry")) return "Idli pieces tossed in tangy pav bhaji masala";
+        if (n.includes("masala pav")) return "Toasted pav tossed in spicy buttered masala";
+        return "Spiced mashed vegetable bhaji served with buttered pav";
+      }
+
+      if (c === "Papad") {
+        if (n.includes("masala")) return "Crispy papad topped with spiced onion-tomato mix";
+        if (n.includes("fried")) return "Golden deep-fried crisp lentil wafer";
+        return "Light dry-roasted crisp lentil wafer";
+      }
+
+      if (c === "Salad & Raita") {
+        if (n.includes("cheese cherry pineapple")) return "Classic sweet-savory party skewer appetizer";
+        if (n.includes("raita")) return "Cooling spiced yogurt side dish";
+        return "Freshly sliced crisp garden vegetables";
+      }
+
+      if (c === "Soup") {
+        if (n.includes("manchow")) return "Spicy garlic-soy soup topped with crispy noodles";
+        if (n.includes("hot & sour")) return "Tangy, peppery Indo-Chinese vegetable broth";
+        if (n.includes("clear")) return "Light, healthy spiced vegetable broth";
+        if (n.includes("lemon coriander")) return "Zesty fresh herb & lemon veg soup";
+        if (n.includes("sweet corn")) return "Mildly sweet creamy corn kernel soup";
+        if (n.includes("minestrone")) return "Hearty Italian-style tomato & veg soup";
+        return "Warm, comforting vegetarian starter soup";
+      }
+
+      if (c === "Chinese Starters") {
+        if (n.includes("platter")) return "Assorted mix of crispy Indo-Chinese starters";
+        if (n.includes("spring roll")) return "Crispy rolled pastry stuffed with veggies";
+        if (n.includes("chopsuey")) return "Crispy fried noodles with sweet-tangy veg sauce";
+        if (n.includes("hot pan")) return "Sizzling Indo-Chinese tossed veggies in spicy sauce";
+        if (n.includes("lollypop")) return "Crispy spiced cauliflower florets on a stick";
+        if (n.includes("manchurian")) return "Fried veg balls tossed in savory garlic-soy sauce";
+        if (n.includes("crispy")) return "Batter-fried strips tossed in tangy spicy sauce";
+        return "Savory wok-tossed Indo-Chinese appetizer";
+      }
+
+      if (c === "Tandoor Starters") {
+        if (n.includes("platter")) return "Assorted mix of clay-oven grilled tikkas & kababs";
+        if (n.includes("sheek kabab")) return "Skewered spiced minced vegetable kababs";
+        return "Char-grilled in clay oven with aromatic Indian spices";
+      }
+
+      if (c === "Punjabi") {
+        if (n.includes("dal makhani")) return "Slow-cooked creamy black lentils with butter";
+        if (n.includes("dal tadka") || n.includes("dal fry")) return "Yellow lentils tempered with ghee, cumin & garlic";
+        if (n.includes("dal palak")) return "Wholesome yellow lentils cooked with spinach";
+        if (n.includes("palak")) return "Smooth, mildly spiced spinach gravy";
+        if (n.includes("bhurji")) return "Scrambled cottage cheese sautéed with onion & spices";
+        if (n.includes("kofta")) return "Soft veg-paneer dumplings in rich creamy gravy";
+        if (n.includes("kolhapuri")) return "Spicy roasted-coconut & red-chili Maharashtrian curry";
+        if (n.includes("paneer butter masala")) return "Soft paneer in velvety cashew-tomato butter gravy";
+        if (n.includes("paneer tikka masala")) return "Char-grilled paneer in smoky spiced tomato gravy";
+        return "Classic North Indian spiced gravy dish";
+      }
+
+      if (c === "Ayodhya Special Veg") {
+        if (n.includes("basket")) return "Chef's rich gravy served inside a crisp edible basket";
+        if (n.includes("kaju")) return "Rich, creamy cashew-nut specialty curry";
+        if (n.includes("kofta")) return "Stuffed dumplings simmered in royal spiced gravy";
+        if (n.includes("kala masala")) return "Authentic dark roasted-spice Maharashtrian curry";
+        return "Chef's signature rich house-special gravy";
+      }
+
+      if (c === "Continental") {
+        if (n.includes("pasta")) return "Creamy white or tangy red sauce pasta with veggies";
+        if (n.includes("spaghetti")) return "Classic Italian spaghetti in tomato-herb sauce";
+        if (n.includes("boiled veg")) return "Lightly steamed seasoned mixed vegetables";
+        return "Oven-baked cheesy continental vegetable classic";
+      }
+
+      if (c === "Thai Curry") return "Fragrant coconut-milk curry with exotic veggies & herbs";
+      if (c === "Sizzler") return "Hot sizzling platter served with veggies, rice/noodles & sauce";
+
+      if (c === "Chinese Rice & Noodles") {
+        if (n.includes("noodle") && n.includes("rice")) return "Wok-tossed combo of fried rice & noodles";
+        if (n.includes("noodle")) return "Stir-fried noodles with crisp veggies & sauces";
+        return "Wok-tossed fragrant fried rice with veggies & sauces";
+      }
+
+      if (c === "Tandoor") {
+        if (n.includes("basket")) return "Assorted platter of freshly baked Indian breads";
+        if (n.includes("paratha")) return "Flaky layered or stuffed whole-wheat flatbread";
+        if (n.includes("naan")) return "Soft clay-oven leavened flatbread";
+        if (n.includes("kulcha")) return "Soft stuffed or plain tandoori flatbread";
+        if (n.includes("chapati")) return "Thin soft whole-wheat griddle flatbread";
+        return "Freshly baked clay-oven whole-wheat flatbread";
+      }
+
+      if (c === "Veg Thali") return "Complete balanced meal platter with sabzi, dal, roti, rice & sweet";
+
+      if (c === "Rice") {
+        if (n.includes("biryani")) return "Aromatic layered basmati rice with spiced veggies";
+        if (n.includes("khichadi")) return "Comforting moong dal & rice tempered with ghee";
+        if (n.includes("curd rice")) return "Cooling yogurt-mixed rice with South Indian tadka";
+        if (n.includes("pulav")) return "Fragrant basmati rice sautéed with veggies & mild spices";
+        return "Fragrant basmati rice dish";
+      }
+
+      if (c === "Fresh Fruit Juice") {
+        if (n.includes("ganga jamuna")) return "Fresh blend of orange & sweet lime juice";
+        return "Freshly extracted chilled natural fruit juice";
+      }
+
+      if (c === "Mocktails") return "Refreshing chilled non-alcoholic cooler";
+      if (c === "Mastani") return "Pune's iconic thick milkshake topped with ice cream & dry fruits";
+      if (c === "Milk Shakes") {
+        if (n.includes("cold coffee")) return "Chilled creamy blended coffee shake";
+        return "Chilled creamy blended milkshake";
+      }
+      if (c === "Falooda") return "Chilled rose milk dessert with vermicelli, sabja & ice cream";
+      if (c === "Ice Cream") {
+        if (n.includes("sundae")) return "Layered ice cream treat with sauces & toppings";
+        return "Baskin Robbins chilled creamy ice cream scoop";
+      }
+      if (c === "Desserts") {
+        if (n.includes("gulab jamun")) return "Warm soft khoya dumplings in rose-cardamom syrup";
+        if (n.includes("fruit salad")) return "Chilled medley of fresh seasonal cut fruits";
+        if (n.includes("jelly")) return "Chilled sweet fruit-flavored jelly dessert";
+        return "Sweet traditional dessert";
+      }
+      if (c === "Special Dry Fruit Milk Shakes") return "Thick creamy shake loaded with rich dry fruits & nuts";
+      if (c === "Kaju Milk Shakes Desserts") return "Loaded signature ice cream & dry-fruit dessert";
+
+      return "Freshly prepared pure-vegetarian dish";
+    }
+
+    // Returns taste, temperature/serving tag, color classes, and a short "how to eat" guide
+    function getDishTasteProfile(item) {
+      const n = item.name.toLowerCase();
+      const c = item.category;
+
+      let taste = "Savory";
+      let tasteClass = "bg-stone-100 text-stone-700 border-stone-200";
+      let temp = "Hot";
+      let tempClass = "bg-orange-50 text-orange-700 border-orange-200";
+      let eatTip = "Serve hot and enjoy fresh";
+
+      if (c === "Refreshers") {
+        if (n.includes("tea") || n.includes("coffee") || n.includes("hot chocolate")) {
+          taste = n.includes("hot chocolate") ? "Sweet" : "Mild";
+          tasteClass = n.includes("hot chocolate") ? "bg-pink-50 text-pink-700 border-pink-200" : "bg-emerald-50 text-emerald-700 border-emerald-200";
+          temp = "Hot";
+          eatTip = "Sip slowly while warm";
+        } else if (n.includes("milk glass")) {
+          taste = "Mild";
+          tasteClass = "bg-emerald-50 text-emerald-700 border-emerald-200";
+          temp = "Warm";
+          tempClass = "bg-amber-50 text-amber-700 border-amber-200";
+          eatTip = "Enjoy warm or chilled";
+        } else if (n.includes("mango lassi")) {
+          taste = "Extra Sweet";
+          tasteClass = "bg-fuchsia-50 text-fuchsia-700 border-fuchsia-200";
+          temp = "Chilled";
+          tempClass = "bg-sky-50 text-sky-700 border-sky-200";
+          eatTip = "Stir well & sip chilled";
+        } else if (n.includes("lassi")) {
+          taste = "Sweet";
+          tasteClass = "bg-pink-50 text-pink-700 border-pink-200";
+          temp = "Chilled";
+          tempClass = "bg-sky-50 text-sky-700 border-sky-200";
+          eatTip = "Stir well & drink chilled";
+        } else if (n.includes("lime") || n.includes("lemon") || n.includes("jal jeera")) {
+          taste = "Tangy";
+          tasteClass = "bg-yellow-50 text-yellow-800 border-yellow-200";
+          temp = "Chilled";
+          tempClass = "bg-sky-50 text-sky-700 border-sky-200";
+          eatTip = "Sip chilled to refresh";
+        } else {
+          taste = "Mild";
+          tasteClass = "bg-emerald-50 text-emerald-700 border-emerald-200";
+          temp = "Chilled";
+          tempClass = "bg-sky-50 text-sky-700 border-sky-200";
+          eatTip = "Best served chilled";
+        }
+      } else if (c.startsWith("Snacks")) {
+        if (n.includes("sheera")) {
+          taste = "Sweet";
+          tasteClass = "bg-pink-50 text-pink-700 border-pink-200";
+          temp = "Warm";
+          tempClass = "bg-amber-50 text-amber-700 border-amber-200";
+          eatTip = "Eat warm with a spoon";
+        } else if (n.includes("misal")) {
+          taste = "Spicy";
+          tasteClass = "bg-rose-50 text-rose-700 border-rose-200";
+          temp = "Hot";
+          eatTip = "Mix farsan & dip pav";
+        } else if (n.includes("dahi")) {
+          taste = "Tangy";
+          tasteClass = "bg-yellow-50 text-yellow-800 border-yellow-200";
+          temp = "Cold";
+          tempClass = "bg-sky-50 text-sky-700 border-sky-200";
+          eatTip = "Spoon chilled with chutney";
+        } else if (n.includes("wada") || n.includes("idli fry") || n.includes("kachori") || n.includes("sabudana")) {
+          taste = "Medium Spicy";
+          tasteClass = "bg-amber-50 text-amber-800 border-amber-200";
+          temp = "Crispy";
+          tempClass = "bg-orange-50 text-orange-700 border-orange-200";
+          eatTip = "Eat crispy with hot chutney";
+        } else {
+          taste = "Mild";
+          tasteClass = "bg-emerald-50 text-emerald-700 border-emerald-200";
+          temp = "Hot";
+          eatTip = "Best with chutney & sambar";
+        }
+      } else if (c === "Dosa & Uttappas") {
+        if (n.includes("mysore") || n.includes("sezwan") || n.includes("chilly")) {
+          taste = "Spicy";
+          tasteClass = "bg-rose-50 text-rose-700 border-rose-200";
+        } else if (n.includes("masala") || n.includes("cut dosa") || n.includes("uttap")) {
+          taste = "Medium Spicy";
+          tasteClass = "bg-amber-50 text-amber-800 border-amber-200";
+        } else {
+          taste = "Mild";
+          tasteClass = "bg-emerald-50 text-emerald-700 border-emerald-200";
+        }
+        temp = n.includes("uttap") || n.includes("set dosa") || n.includes("puri") ? "Hot" : "Crispy";
+        tempClass = "bg-orange-50 text-orange-700 border-orange-200";
+        eatTip = temp === "Crispy" ? "Eat crispy before it softens" : "Best with hot sambar & chutney";
+      } else if (c === "Sandwiches") {
+        if (n.includes("chilly")) {
+          taste = "Spicy";
+          tasteClass = "bg-rose-50 text-rose-700 border-rose-200";
+        } else if (n.includes("jam")) {
+          taste = "Sweet";
+          tasteClass = "bg-pink-50 text-pink-700 border-pink-200";
+        } else {
+          taste = "Mild";
+          tasteClass = "bg-emerald-50 text-emerald-700 border-emerald-200";
+        }
+        temp = n.includes("toast") || n.includes("grill") || n.includes("burger") || n.includes("garlic") ? "Crispy" : "Cold";
+        tempClass = temp === "Crispy" ? "bg-orange-50 text-orange-700 border-orange-200" : "bg-sky-50 text-sky-700 border-sky-200";
+        eatTip = "Dip in green chutney & ketchup";
+      } else if (c === "Pakodas") {
+        taste = "Medium Spicy";
+        tasteClass = "bg-amber-50 text-amber-800 border-amber-200";
+        temp = "Crispy";
+        tempClass = "bg-orange-50 text-orange-700 border-orange-200";
+        eatTip = "Great for sharing at table";
+      } else if (c === "Pizza") {
+        taste = "Medium Spicy";
+        tasteClass = "bg-amber-50 text-amber-800 border-amber-200";
+        temp = "Hot";
+        eatTip = "Eat hot while cheese stretches";
+      } else if (c.startsWith("Pav Bhaji")) {
+        taste = n.includes("jain") || n.includes("extra pav") || n.includes("single pav") ? "Mild" : "Medium Spicy";
+        tasteClass = taste === "Mild" ? "bg-emerald-50 text-emerald-700 border-emerald-200" : "bg-amber-50 text-amber-800 border-amber-200";
+        temp = "Hot";
+        eatTip = "Squeeze lemon & dip buttered pav";
+      } else if (c === "Papad") {
+        taste = n.includes("masala") ? "Tangy" : "Savory";
+        tasteClass = n.includes("masala") ? "bg-yellow-50 text-yellow-800 border-yellow-200" : "bg-stone-100 text-stone-700 border-stone-200";
+        temp = "Crispy";
+        tempClass = "bg-orange-50 text-orange-700 border-orange-200";
+        eatTip = "Crunch fresh before main course";
+      } else if (c === "Salad & Raita") {
+        taste = n.includes("kashmiri") || n.includes("pineapple") ? "Sweet" : "Mild";
+        tasteClass = taste === "Sweet" ? "bg-pink-50 text-pink-700 border-pink-200" : "bg-emerald-50 text-emerald-700 border-emerald-200";
+        temp = "Cold";
+        tempClass = "bg-sky-50 text-sky-700 border-sky-200";
+        eatTip = "Pair chilled with spicy curries";
+      } else if (c === "Soup") {
+        if (n.includes("manchow") || n.includes("hot & sour")) {
+          taste = "Spicy";
+          tasteClass = "bg-rose-50 text-rose-700 border-rose-200";
+        } else if (n.includes("sweet corn")) {
+          taste = "Mild";
+          tasteClass = "bg-emerald-50 text-emerald-700 border-emerald-200";
+        } else {
+          taste = "Savory";
+        }
+        temp = "Hot";
+        eatTip = "Sip hot before your starters";
+      } else if (c === "Chinese Starters") {
+        taste = n.includes("chilly") || n.includes("chilli") || n.includes("spicy") || n.includes("dragon") || n.includes("65") ? "Spicy" : "Medium Spicy";
+        tasteClass = taste === "Spicy" ? "bg-rose-50 text-rose-700 border-rose-200" : "bg-amber-50 text-amber-800 border-amber-200";
+        temp = n.includes("hot pan") ? "Sizzling" : "Crispy";
+        tempClass = "bg-orange-50 text-orange-700 border-orange-200";
+        eatTip = "Great for sharing at table";
+      } else if (c === "Tandoor Starters") {
+        taste = n.includes("malai") ? "Mild" : n.includes("angara") || n.includes("sholay") || n.includes("kalimiri") ? "Spicy" : "Medium Spicy";
+        tasteClass = taste === "Mild" ? "bg-emerald-50 text-emerald-700 border-emerald-200" : taste === "Spicy" ? "bg-rose-50 text-rose-700 border-rose-200" : "bg-amber-50 text-amber-800 border-amber-200";
+        temp = "Hot";
+        eatTip = "Dip smoky pieces in mint chutney";
+      } else if (c === "Punjabi" || c === "Ayodhya Special Veg" || c === "Thai Curry") {
+        if (n.includes("kolhapuri") || n.includes("angara") || n.includes("65") || n.includes("kala masala") || n.includes("maratha") || n.includes("chilli")) {
+          taste = "Spicy";
+          tasteClass = "bg-rose-50 text-rose-700 border-rose-200";
+        } else if (n.includes("butter") || n.includes("malai") || n.includes("makhani") || n.includes("kaju") || n.includes("navaratna") || n.includes("shahi") || n.includes("dal fry")) {
+          taste = "Mild";
+          tasteClass = "bg-emerald-50 text-emerald-700 border-emerald-200";
+        } else {
+          taste = "Medium Spicy";
+          tasteClass = "bg-amber-50 text-amber-800 border-amber-200";
+        }
+        temp = "Hot";
+        eatTip = c === "Thai Curry" ? "Spoon over hot steamed rice" : "Scoop with warm butter naan";
+      } else if (c === "Continental") {
+        taste = "Mild";
+        tasteClass = "bg-emerald-50 text-emerald-700 border-emerald-200";
+        temp = "Hot";
+        eatTip = "Eat warm straight from dish";
+      } else if (c === "Sizzler") {
+        taste = "Medium Spicy";
+        tasteClass = "bg-amber-50 text-amber-800 border-amber-200";
+        temp = "Sizzling";
+        tempClass = "bg-rose-50 text-rose-700 border-rose-200";
+        eatTip = "Careful, hot! Enjoy while sizzling";
+      } else if (c === "Chinese Rice & Noodles") {
+        taste = n.includes("schezwan") || n.includes("triple") ? "Spicy" : "Medium Spicy";
+        tasteClass = taste === "Spicy" ? "bg-rose-50 text-rose-700 border-rose-200" : "bg-amber-50 text-amber-800 border-amber-200";
+        temp = "Hot";
+        eatTip = "Pair with hot Manchurian gravy";
+      } else if (c === "Tandoor") {
+        taste = "Mild";
+        tasteClass = "bg-emerald-50 text-emerald-700 border-emerald-200";
+        temp = "Hot";
+        eatTip = "Best soft with rich curries";
+      } else if (c === "Veg Thali") {
+        taste = "Medium Spicy";
+        tasteClass = "bg-amber-50 text-amber-800 border-amber-200";
+        temp = "Hot";
+        eatTip = "Enjoy complete meal in courses";
+      } else if (c === "Rice") {
+        if (n.includes("biryani") || n.includes("maratha")) {
+          taste = "Medium Spicy";
+          tasteClass = "bg-amber-50 text-amber-800 border-amber-200";
+        } else {
+          taste = "Mild";
+          tasteClass = "bg-emerald-50 text-emerald-700 border-emerald-200";
+        }
+        temp = n.includes("curd rice") ? "Cold" : "Hot";
+        tempClass = n.includes("curd rice") ? "bg-sky-50 text-sky-700 border-sky-200" : "bg-orange-50 text-orange-700 border-orange-200";
+        eatTip = n.includes("biryani") ? "Mix gently & pair with raita" : n.includes("curd rice") ? "Enjoy chilled as comfort dish" : "Pair with hot dal or curry";
+      } else if (c === "Fresh Fruit Juice" || c === "Mocktails") {
+        taste = n.includes("mojito") || n.includes("lime") || n.includes("logan") ? "Tangy" : "Sweet";
+        tasteClass = taste === "Tangy" ? "bg-yellow-50 text-yellow-800 border-yellow-200" : "bg-pink-50 text-pink-700 border-pink-200";
+        temp = "Chilled";
+        tempClass = "bg-sky-50 text-sky-700 border-sky-200";
+        eatTip = "Stir well & sip chilled";
+      } else if (c === "Mastani" || c === "Special Dry Fruit Milk Shakes" || c === "Falooda") {
+        taste = "Extra Sweet";
+        tasteClass = "bg-fuchsia-50 text-fuchsia-700 border-fuchsia-200";
+        temp = "Chilled";
+        tempClass = "bg-sky-50 text-sky-700 border-sky-200";
+        eatTip = "Spoon ice cream, then sip";
+      } else if (c === "Milk Shakes") {
+        taste = "Sweet";
+        tasteClass = "bg-pink-50 text-pink-700 border-pink-200";
+        temp = "Chilled";
+        tempClass = "bg-sky-50 text-sky-700 border-sky-200";
+        eatTip = "Sip chilled straight away";
+      } else if (c === "Ice Cream" || c === "Kaju Milk Shakes Desserts") {
+        taste = n.includes("brownie") || n.includes("sundae") || n.includes("special") || n.includes("delight") ? "Extra Sweet" : "Sweet";
+        tasteClass = taste === "Extra Sweet" ? "bg-fuchsia-50 text-fuchsia-700 border-fuchsia-200" : "bg-pink-50 text-pink-700 border-pink-200";
+        temp = n.includes("sizzling") ? "Sizzling" : "Cold";
+        tempClass = n.includes("sizzling") ? "bg-rose-50 text-rose-700 border-rose-200" : "bg-sky-50 text-sky-700 border-sky-200";
+        eatTip = n.includes("sizzling") ? "Eat hot brownie with cold scoop" : "Enjoy chilled before it melts";
+      } else if (c === "Desserts") {
+        taste = n.includes("gulab jamun") ? "Extra Sweet" : "Sweet";
+        tasteClass = taste === "Extra Sweet" ? "bg-fuchsia-50 text-fuchsia-700 border-fuchsia-200" : "bg-pink-50 text-pink-700 border-pink-200";
+        temp = n.includes("gulab jamun") ? "Warm" : "Chilled";
+        tempClass = n.includes("gulab jamun") ? "bg-amber-50 text-amber-700 border-amber-200" : "bg-sky-50 text-sky-700 border-sky-200";
+        eatTip = n.includes("gulab jamun") ? "Eat warm in sweet syrup" : "Enjoy chilled with a spoon";
+      }
+
+      return { taste, tasteClass, temp, tempClass, eatTip };
+    }
+
+    // =========================================================================
+    // CATEGORY TABS, TASTE TABS & MENU RENDERING
+    // =========================================================================
+    function renderCategoryTabs() {
+      const container = document.getElementById("category-tabs");
+      container.innerHTML = categories.map(cat => {
+        const isActive = activeCategory === cat;
+        const activeClasses = isActive
+          ? "bg-stone-900 text-white border-stone-900 shadow-sm"
+          : "bg-white text-stone-600 border-stone-200 hover:bg-amber-50";
+        return `
+          <button
+            type="button"
+            onclick="selectCategory('${escapeJs(cat)}')"
+            class="shrink-0 whitespace-nowrap px-3.5 py-1.5 rounded-full text-xs font-bold border transition ${activeClasses}"
+          >
+            ${escapeHtml(cat)}
+          </button>
+        `;
+      }).join("");
+    }
+
+    function renderTasteTabs() {
+      const container = document.getElementById("taste-tabs");
+      container.innerHTML = tasteFilters.map(t => {
+        const isActive = activeTaste === t;
+        const activeClasses = isActive
+          ? "bg-amber-600 text-white border-amber-600 shadow-sm"
+          : "bg-amber-50/70 text-amber-900 border-amber-200/80 hover:bg-amber-100";
+        return `
+          <button
+            type="button"
+            onclick="selectTaste('${escapeJs(t)}')"
+            class="shrink-0 whitespace-nowrap px-2.5 py-1 rounded-full text-[11px] font-semibold border transition ${activeClasses}"
+          >
+            ${escapeHtml(t)}
+          </button>
+        `;
+      }).join("");
+    }
+
+    function selectCategory(category) {
+      activeCategory = category;
+      renderCategoryTabs();
+      renderMenuItems();
+    }
+
+    function selectTaste(taste) {
+      activeTaste = taste;
+      renderTasteTabs();
+      renderMenuItems();
+    }
+
+    function handleMenuFilter() {
+      const input = document.getElementById("menu-search-input");
+      const clearBtn = document.getElementById("clear-search-btn");
+      searchQuery = input.value.trim().toLowerCase();
+      if (searchQuery.length > 0) {
+        clearBtn.classList.remove("hidden");
+      } else {
+        clearBtn.classList.add("hidden");
+      }
+      renderMenuItems();
+    }
+
+    function clearMenuSearch() {
+      const input = document.getElementById("menu-search-input");
+      input.value = "";
+      searchQuery = "";
+      activeTaste = "All Tastes";
+      document.getElementById("clear-search-btn").classList.add("hidden");
+      renderTasteTabs();
+      renderMenuItems();
+    }
+
+    function matchesTasteFilter(profile, filter) {
+      if (filter === "All Tastes") return true;
+      if (filter === "Spicy") return profile.taste === "Spicy";
+      if (filter === "Medium / Mild") return profile.taste === "Medium Spicy" || profile.taste === "Mild";
+      if (filter === "Sweet") return profile.taste === "Sweet" || profile.taste === "Extra Sweet";
+      if (filter === "Cold / Chilled") return profile.temp === "Cold" || profile.temp === "Chilled";
+      if (filter === "Hot") return profile.temp === "Hot" || profile.temp === "Warm" || profile.temp === "Sizzling" || profile.temp === "Crispy";
+      return true;
+    }
+
+    function renderMenuItems() {
+      const container = document.getElementById("menu-items-container");
+      const emptyState = document.getElementById("menu-empty-state");
+      const countBadge = document.getElementById("menu-count-badge");
+      const activeBanner = document.getElementById("active-category-banner");
+
+      // Show active category heading with bracketed idea cleanly below the pills
+      if (activeCategory !== "All") {
+        const info = categoryInfo[activeCategory] || "";
+        activeBanner.classList.remove("hidden");
+        activeBanner.innerHTML = `
+          <div class="text-xs font-extrabold text-stone-900">
+            ${escapeHtml(activeCategory)}${info ? ` <span class="font-medium text-amber-800">(${escapeHtml(info)})</span>` : ""}
+          </div>
+        `;
+      } else {
+        activeBanner.classList.add("hidden");
+        activeBanner.innerHTML = "";
+      }
+
+      const filtered = menuData.filter(item => {
+        const idea = getDishIdea(item).toLowerCase();
+        const catInfo = (categoryInfo[item.category] || "").toLowerCase();
+        const profile = getDishTasteProfile(item);
+        const matchesCategory = activeCategory === "All" || item.category === activeCategory;
+        const matchesTaste = matchesTasteFilter(profile, activeTaste);
+        const matchesSearch =
+          !searchQuery ||
+          item.name.toLowerCase().includes(searchQuery) ||
+          idea.includes(searchQuery) ||
+          item.category.toLowerCase().includes(searchQuery) ||
+          catInfo.includes(searchQuery) ||
+          profile.taste.toLowerCase().includes(searchQuery) ||
+          profile.temp.toLowerCase().includes(searchQuery) ||
+          profile.eatTip.toLowerCase().includes(searchQuery);
+        return matchesCategory && matchesTaste && matchesSearch;
+      });
+
+      countBadge.textContent = `${filtered.length} ${filtered.length === 1 ? "item" : "items"}`;
+
+      if (filtered.length === 0) {
+        container.innerHTML = "";
+        emptyState.classList.remove("hidden");
+        return;
+      }
+
+      emptyState.classList.add("hidden");
+      container.innerHTML = filtered.map(item => {
+        const idea = getDishIdea(item);
+        const catIdea = categoryInfo[item.category] || "";
+        const profile = getDishTasteProfile(item);
+        return `
+          <article class="bg-white rounded-2xl p-3.5 border border-stone-200/80 shadow-sm flex items-start justify-between gap-3 hover:border-amber-300 transition">
+            <div class="space-y-1.5 min-w-0">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="veg-badge" title="Pure Veg"></span>
+                <h3 class="text-xs sm:text-sm font-bold text-stone-900">${escapeHtml(item.name)}</h3>
+                ${item.badge ? `<span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800">${escapeHtml(item.badge)}</span>` : ""}
+              </div>
+              <p class="text-[11px] text-stone-500 leading-relaxed">(${escapeHtml(idea)})</p>
+              <div class="flex items-center gap-1.5 flex-wrap pt-0.5">
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full border ${profile.tasteClass}">${escapeHtml(profile.taste)}</span>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full border ${profile.tempClass}">${escapeHtml(profile.temp)}</span>
+                <span class="text-[10px] font-medium text-stone-500 italic">${escapeHtml(profile.eatTip)}</span>
+              </div>
+              <span class="inline-block text-[10px] font-semibold text-stone-400">${escapeHtml(item.category)}${catIdea ? ` • ${escapeHtml(catIdea)}` : ""}</span>
+            </div>
+            <div class="shrink-0 text-right">
+              <span class="inline-block bg-emerald-50 text-emerald-800 border border-emerald-200 font-extrabold text-xs px-2.5 py-1 rounded-xl">
+                ₹${escapeHtml(String(item.price))}
+              </span>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    // =========================================================================
+    // VCARD (.VCF) CONTACT DOWNLOAD & WIFI COPY
+    // =========================================================================
+    function downloadRestaurantVCard() {
+      const vcard = [
+        "BEGIN:VCARD",
+        "VERSION:3.0",
+        "FN:Ayodhya Veg",
+        "ORG:Ayodhya Veg Pure Veg Family Restaurant",
+        "TEL;TYPE=WORK,VOICE:+919730207078",
+        "ADR;TYPE=WORK:;;Vakil Nagar, Erandwane;Pune;Maharashtra;;India",
+        "NOTE:Pure Veg Family Restaurant in Erandwane, Pune",
+        "END:VCARD"
+      ].join("\n");
+
+      const blob = new Blob([vcard], { type: "text/vcard;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = "Ayodhya_Veg_Pune.vcf";
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+
+      showToast("Ayodhya Veg contact (.vcf) saved!");
+    }
+
+    function copyWifiPassword() {
+      const passText = wifiConfig.pass;
+      const tempInput = document.createElement("textarea");
+      tempInput.value = passText;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand("copy");
+        showToast(`Wi-Fi password "${passText}" copied!`);
+      } catch (e) {
+        showToast(`Wi-Fi Password: ${passText}`);
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    function showToast(message) {
+      const banner = document.getElementById("toast-banner");
+      document.getElementById("toast-text").textContent = message;
+      banner.classList.remove("hidden");
+      setTimeout(() => {
+        banner.classList.add("hidden");
+      }, 2600);
+    }
+
+    function escapeHtml(val) {
+      return String(val)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function escapeJs(val) {
+      return String(val).replace(/\\/g, "\\\\").replace(/'/g, "\\'");
+    }
+  </script>
+</body>
+</html>
